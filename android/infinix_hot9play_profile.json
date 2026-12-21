@@ -1,0 +1,52 @@
+{
+  "device": "Infinix Hot 9 Play",
+  "models": ["X680", "X680B", "X680C"],
+  "android_target": {
+    "rust_target": "aarch64-linux-android",
+    "abi": "arm64-v8a",
+    "min_sdk": 28,
+    "target_sdk": 34,
+    "orientation": "sensorLandscape"
+  },
+  "hardware_variants": [
+    {
+      "variant": "32GB / 2GB RAM",
+      "os": "Android 9.0 Pie (Go edition)",
+      "soc": "MediaTek MT6761 Helio A22 (12 nm)",
+      "cpu": "Quad-core 2.0 GHz Cortex-A53",
+      "gpu": "PowerVR GE8300",
+      "display": "720x1640 IPS LCD (6.82 in)"
+    },
+    {
+      "variant": "32GB/64GB / 3-4GB RAM",
+      "os": "Android 9.0 Pie / Android 10 (XOS 6.0)",
+      "soc": "MediaTek MT6762D Helio A25 (12 nm)",
+      "cpu": "Octa-core (4x1.8 GHz + 4x1.5 GHz Cortex-A53)",
+      "gpu": "PowerVR GE8320",
+      "display": "720x1640 IPS LCD (6.82 in)"
+    }
+  ],
+  "recommended_backend": "opengl",
+  "recommended_ultra_light_settings": {
+    "renderDistance": 4,
+    "fancyGraphics": false,
+    "ao": 0,
+    "clouds": 0,
+    "particles": 2,
+    "entityShadows": false,
+    "mipmapLevels": 0,
+    "enableVsync": false,
+    "maxFps": 40,
+    "ofFogType": 0,
+    "ofSmoothFps": true,
+    "ofLazyChunkLoading": true,
+    "ofAoLevel": 0.0,
+    "touchscreen": true
+  },
+  "diagnosis_flow": {
+    "duration_seconds": 300,
+    "max_frame_samples": 50000,
+    "button_location": "Pojok kanan atas Pause Menu (GuiIngameMenu) dan Options (GuiOptions)",
+    "action_apply_label": "Gunakan Hasil Tes Performa"
+  }
+}
